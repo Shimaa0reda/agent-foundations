@@ -1,0 +1,8 @@
+# Runtime dependencies for the digital twin agent.
+# Pinned to major/minor floors so a fresh Hugging Face Space resolves quickly.
+
+gradio>=5.0,<7.0
+huggingface_hub>=0.26
+openai>=1.40
+python-dotenv>=1.0
+requests>=2.31

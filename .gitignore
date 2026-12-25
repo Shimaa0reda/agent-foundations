@@ -1,0 +1,32 @@
+# Secrets - never commit these
+.env
+.env.*
+!.env.example
+*.pem
+
+# Runtime data written by the twin (visitor emails, unanswered questions)
+data/*
+!data/.gitkeep
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.python-version
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Gradio
+.gradio/
+flagged/
+gradio_cached_examples/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
